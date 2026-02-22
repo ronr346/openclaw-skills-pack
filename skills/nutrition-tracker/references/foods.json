@@ -1,0 +1,473 @@
+{
+  "foods": {
+    "אורז לבן מבושל": {
+      "calories": 130,
+      "protein": 2.7,
+      "carbs": 28,
+      "fat": 0.3,
+      "unit": "100g"
+    },
+    "אורז חום מבושל": {
+      "calories": 112,
+      "protein": 2.6,
+      "carbs": 23,
+      "fat": 0.9,
+      "unit": "100g"
+    },
+    "חזה עוף מבושל": {
+      "calories": 165,
+      "protein": 31,
+      "carbs": 0,
+      "fat": 3.6,
+      "unit": "100g"
+    },
+    "חזה עוף חי": {
+      "calories": 120,
+      "protein": 23,
+      "carbs": 0,
+      "fat": 2.6,
+      "unit": "100g"
+    },
+    "ביצה שלמה": {
+      "calories": 78,
+      "protein": 6,
+      "carbs": 0.6,
+      "fat": 5,
+      "unit": "unit"
+    },
+    "חלבון ביצה": {
+      "calories": 17,
+      "protein": 3.6,
+      "carbs": 0.2,
+      "fat": 0.1,
+      "unit": "unit"
+    },
+    "טונה בשמן": {
+      "calories": 184,
+      "protein": 25,
+      "carbs": 0,
+      "fat": 9,
+      "unit": "100g"
+    },
+    "טונה במים": {
+      "calories": 116,
+      "protein": 26,
+      "carbs": 0,
+      "fat": 1,
+      "unit": "100g"
+    },
+    "סלמון": {
+      "calories": 208,
+      "protein": 20,
+      "carbs": 0,
+      "fat": 13,
+      "unit": "100g"
+    },
+    "בשר בקר רזה טחון": {
+      "calories": 215,
+      "protein": 26,
+      "carbs": 0,
+      "fat": 12,
+      "unit": "100g"
+    },
+    "פסטה מבושלת": {
+      "calories": 131,
+      "protein": 5,
+      "carbs": 25,
+      "fat": 1.1,
+      "unit": "100g"
+    },
+    "לחם לבן": {
+      "calories": 265,
+      "protein": 9,
+      "carbs": 49,
+      "fat": 3.2,
+      "unit": "100g"
+    },
+    "לחם מלא": {
+      "calories": 247,
+      "protein": 13,
+      "carbs": 41,
+      "fat": 4.2,
+      "unit": "100g"
+    },
+    "פיתה": {
+      "calories": 275,
+      "protein": 9,
+      "carbs": 55,
+      "fat": 1.2,
+      "unit": "100g"
+    },
+    "שיבולת שועל": {
+      "calories": 389,
+      "protein": 17,
+      "carbs": 66,
+      "fat": 7,
+      "unit": "100g"
+    },
+    "בננה": {
+      "calories": 89,
+      "protein": 1.1,
+      "carbs": 23,
+      "fat": 0.3,
+      "unit": "unit"
+    },
+    "תפוח": {
+      "calories": 52,
+      "protein": 0.3,
+      "carbs": 14,
+      "fat": 0.2,
+      "unit": "unit"
+    },
+    "גבינה צהובה": {
+      "calories": 402,
+      "protein": 25,
+      "carbs": 1.3,
+      "fat": 33,
+      "unit": "100g"
+    },
+    "קוטג'": {
+      "calories": 98,
+      "protein": 11,
+      "carbs": 3.4,
+      "fat": 4.3,
+      "unit": "100g"
+    },
+    "יוגורט 0%": {
+      "calories": 56,
+      "protein": 10,
+      "carbs": 4,
+      "fat": 0.3,
+      "unit": "100g"
+    },
+    "חלב 3%": {
+      "calories": 61,
+      "protein": 3.2,
+      "carbs": 4.8,
+      "fat": 3.3,
+      "unit": "100ml"
+    },
+    "שמן זית": {
+      "calories": 884,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 100,
+      "unit": "100g"
+    },
+    "שמן זית כפית": {
+      "calories": 40,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 4.5,
+      "unit": "unit"
+    },
+    "חמאת בוטנים": {
+      "calories": 588,
+      "protein": 25,
+      "carbs": 20,
+      "fat": 50,
+      "unit": "100g"
+    },
+    "בטטה מבושלת": {
+      "calories": 86,
+      "protein": 1.6,
+      "carbs": 20,
+      "fat": 0.1,
+      "unit": "100g"
+    },
+    "תפוח אדמה מבושל": {
+      "calories": 87,
+      "protein": 1.9,
+      "carbs": 20,
+      "fat": 0.1,
+      "unit": "100g"
+    },
+    "ברוקולי": {
+      "calories": 34,
+      "protein": 2.8,
+      "carbs": 7,
+      "fat": 0.4,
+      "unit": "100g"
+    },
+    "מלפפון": {
+      "calories": 16,
+      "protein": 0.7,
+      "carbs": 3.6,
+      "fat": 0.1,
+      "unit": "100g"
+    },
+    "עגבנייה": {
+      "calories": 18,
+      "protein": 0.9,
+      "carbs": 3.9,
+      "fat": 0.2,
+      "unit": "100g"
+    },
+    "אבוקדו": {
+      "calories": 160,
+      "protein": 2,
+      "carbs": 9,
+      "fat": 15,
+      "unit": "100g"
+    },
+    "אגוזי מלך": {
+      "calories": 654,
+      "protein": 15,
+      "carbs": 14,
+      "fat": 65,
+      "unit": "100g"
+    },
+    "שקדים": {
+      "calories": 579,
+      "protein": 21,
+      "carbs": 22,
+      "fat": 50,
+      "unit": "100g"
+    },
+    "פרוטין שייק": {
+      "calories": 120,
+      "protein": 25,
+      "carbs": 3,
+      "fat": 1.5,
+      "unit": "scoop"
+    },
+    "white rice cooked": {
+      "calories": 130,
+      "protein": 2.7,
+      "carbs": 28,
+      "fat": 0.3,
+      "unit": "100g"
+    },
+    "chicken breast cooked": {
+      "calories": 165,
+      "protein": 31,
+      "carbs": 0,
+      "fat": 3.6,
+      "unit": "100g"
+    },
+    "chicken breast raw": {
+      "calories": 120,
+      "protein": 23,
+      "carbs": 0,
+      "fat": 2.6,
+      "unit": "100g"
+    },
+    "egg": {
+      "calories": 78,
+      "protein": 6,
+      "carbs": 0.6,
+      "fat": 5,
+      "unit": "unit"
+    },
+    "eggs": {
+      "calories": 78,
+      "protein": 6,
+      "carbs": 0.6,
+      "fat": 5,
+      "unit": "unit"
+    },
+    "tuna in water": {
+      "calories": 116,
+      "protein": 26,
+      "carbs": 0,
+      "fat": 1,
+      "unit": "100g"
+    },
+    "oats": {
+      "calories": 389,
+      "protein": 17,
+      "carbs": 66,
+      "fat": 7,
+      "unit": "100g"
+    },
+    "banana": {
+      "calories": 89,
+      "protein": 1.1,
+      "carbs": 23,
+      "fat": 0.3,
+      "unit": "unit"
+    },
+    "olive oil": {
+      "calories": 884,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 100,
+      "unit": "100g"
+    },
+    "protein shake": {
+      "calories": 120,
+      "protein": 25,
+      "carbs": 3,
+      "fat": 1.5,
+      "unit": "scoop"
+    },
+    "cottage cheese": {
+      "calories": 98,
+      "protein": 11,
+      "carbs": 3.4,
+      "fat": 4.3,
+      "unit": "100g"
+    },
+    "peanut butter": {
+      "calories": 588,
+      "protein": 25,
+      "carbs": 20,
+      "fat": 50,
+      "unit": "100g"
+    },
+    "sweet potato": {
+      "calories": 86,
+      "protein": 1.6,
+      "carbs": 20,
+      "fat": 0.1,
+      "unit": "100g"
+    },
+    "broccoli": {
+      "calories": 34,
+      "protein": 2.8,
+      "carbs": 7,
+      "fat": 0.4,
+      "unit": "100g"
+    },
+    "avocado": {
+      "calories": 160,
+      "protein": 2,
+      "carbs": 9,
+      "fat": 15,
+      "unit": "100g"
+    },
+    "salmon": {
+      "calories": 208,
+      "protein": 20,
+      "carbs": 0,
+      "fat": 13,
+      "unit": "100g"
+    },
+    "פרגיות מבושלות": {
+      "calories": 219,
+      "protein": 26,
+      "carbs": 0,
+      "fat": 12,
+      "unit": "100g"
+    },
+    "פרגיות חיות": {
+      "calories": 177,
+      "protein": 19,
+      "carbs": 0,
+      "fat": 11,
+      "unit": "100g"
+    },
+    "עוף שלם מבושל": {
+      "calories": 215,
+      "protein": 27,
+      "carbs": 0,
+      "fat": 11,
+      "unit": "100g"
+    },
+    "אפונה ירוקה מבושלת": {
+      "calories": 84,
+      "protein": 5.4,
+      "carbs": 15,
+      "fat": 0.4,
+      "unit": "100g"
+    },
+    "אפונה פטיטים": {
+      "calories": 84,
+      "protein": 5.4,
+      "carbs": 15,
+      "fat": 0.4,
+      "unit": "100g"
+    },
+    "בצל": {
+      "calories": 40,
+      "protein": 1.1,
+      "carbs": 9.3,
+      "fat": 0.1,
+      "unit": "100g"
+    },
+    "פטריות": {
+      "calories": 22,
+      "protein": 3.1,
+      "carbs": 3.3,
+      "fat": 0.3,
+      "unit": "100g"
+    },
+    "חביתה": {
+      "calories": 90,
+      "protein": 6.3,
+      "carbs": 0.5,
+      "fat": 7,
+      "unit": "unit"
+    },
+    "בשר טחון": {
+      "calories": 215,
+      "protein": 26,
+      "carbs": 0,
+      "fat": 12,
+      "unit": "100g"
+    },
+    "כוסמת מבושלת": {
+      "calories": 92,
+      "protein": 3.4,
+      "carbs": 20,
+      "fat": 0.6,
+      "unit": "100g"
+    },
+    "quinoa cooked": {
+      "calories": 120,
+      "protein": 4.4,
+      "carbs": 21,
+      "fat": 1.9,
+      "unit": "100g"
+    },
+    "chicken thighs cooked": {
+      "calories": 219,
+      "protein": 26,
+      "carbs": 0,
+      "fat": 12,
+      "unit": "100g"
+    },
+    "green peas": {
+      "calories": 84,
+      "protein": 5.4,
+      "carbs": 15,
+      "fat": 0.4,
+      "unit": "100g"
+    },
+    "mushrooms": {
+      "calories": 22,
+      "protein": 3.1,
+      "carbs": 3.3,
+      "fat": 0.3,
+      "unit": "100g"
+    },
+    "omelette": {
+      "calories": 90,
+      "protein": 6.3,
+      "carbs": 0.5,
+      "fat": 7,
+      "unit": "unit"
+    },
+    "ground beef": {
+      "calories": 215,
+      "protein": 26,
+      "carbs": 0,
+      "fat": 12,
+      "unit": "100g"
+    },
+    "שניצל מטוגן": {
+      "calories": 260,
+      "protein": 19,
+      "carbs": 13,
+      "fat": 13,
+      "unit": "100g"
+    },
+    "schnitzel fried": {
+      "calories": 260,
+      "protein": 19,
+      "carbs": 13,
+      "fat": 13,
+      "unit": "100g"
+    }
+  }
+}
